@@ -16,7 +16,14 @@
         width: 100%;
         float: none;
     }
+
+    .welkom img,
+    .over_ons img {
+        width: 100%;
+        
+    }
 }
+
     
 .col-1 {width: 8.33%;}
 .col-2 {width: 16.66%;}
@@ -34,7 +41,7 @@
 body {
     font-family: "Arimo", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 400px;
+    font-weight: normal;
     font-style: normal;
     background-color: #FFFFFF;
     font-size: 14px;
@@ -45,6 +52,14 @@ body {
 .algemeen img {
     width: 100%;
     height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.row::after {
+    content: "";
+    display: block;
+    clear: both;
 }
 
 /*header*/
@@ -58,7 +73,7 @@ header {
 
 nav {
     background-color: #be5505;
-    display: flex;
+
     position: absolute;
     height: 40px;
     width: 100%;
@@ -72,10 +87,9 @@ nav {
 }
 
 nav li {
-    display: inline;
-    height: 200px;
-    padding: 10px;
-    text-align: left;
+    display: inline-block;
+    padding: 5px 10px;
+
 }
 
 nav a {
@@ -104,12 +118,7 @@ footer {
     padding: 15px;
     display: inline-block;
     box-sizing: border-box;
-}
-
-.algemeen img {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+    min-height: 100px;
 }
 
 /*kolom rechts*/
@@ -118,7 +127,7 @@ footer {
 }
 
 .welkom h1, .Voorwaarden h1, .contact h1, .over_ons h1 {
-    margin-top: 20;
+    margin-top: 20px;
     color: #D25F07;
 }
 
@@ -152,3 +161,4 @@ button {
     border: none;
     border-radius: 5px;
 }
+
